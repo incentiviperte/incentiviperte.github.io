@@ -90,6 +90,21 @@ URL:https://incentiviperte.github.io/bando/abruzzo-welfare-aziendale-fse
 LOCATION:Abruzzo
 END:VEVENT
 BEGIN:VEVENT
+UID:toscana-internazionalizzazione-pmi-export-2026@incentiviperte.github.io
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Contributi per l’internazionalizzazione delle imprese: bando 2026
+  – PR FESR azione 1.3.1 «Sostegno alle PMI export»
+DESCRIPTION:Domande sul Sistema Fondi Toscana dalle ore 10:00 del 18 novemb
+ re 2026 alle ore 16:00 del 18 dicembre 2026. Sportello aperto (pagina di S
+ viluppo Toscana: «Stato: Aperto»).\nScheda: https://incentiviperte.githu
+ b.io/bando/toscana-internazionalizzazione-pmi-export-2026
+URL:https://incentiviperte.github.io/bando/toscana-internazionalizzazione-p
+ mi-export-2026
+LOCATION:Toscana
+END:VEVENT
+BEGIN:VEVENT
 UID:piemonte-obbligazioni-pmi-2026@incentiviperte.github.io
 DTSTAMP:20261208T000000Z
 DTSTART;VALUE=DATE:20261221
@@ -353,6 +368,20 @@ URL:https://incentiviperte.github.io/bando/cciaa-romagna-fondo-energia-2026
 LOCATION:Emilia-Romagna
 END:VEVENT
 BEGIN:VEVENT
+UID:voucher-cloud-cybersecurity-2026@incentiviperte.github.io
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Voucher Cloud & Cybersecurity per PMI e lavoratori autonomi
+DESCRIPTION:Precompilazione dalle 12:00 del 20/10/2026\; invio dalle 12:00 
+ del 10/11/2026 alle 12:00 del 20/01/2027\, in ordine cronologico\, salvo e
+ saurimento dei fondi. L'elenco incentivi del gestore lo segna «Attivo».\
+ nScheda: https://incentiviperte.github.io/bando/voucher-cloud-cybersecurit
+ y-2026
+URL:https://incentiviperte.github.io/bando/voucher-cloud-cybersecurity-2026
+LOCATION:Nazionali
+END:VEVENT
+BEGIN:VEVENT
 UID:ue-europa-creativa-media-films-on-the-move-2027@incentiviperte.github.i
  o
 DTSTAMP:20261208T000000Z
@@ -411,6 +440,53 @@ DESCRIPTION:Domande dal 21/10/2026 al 27/01/2027 ore 17:00 CET (ora di Brux
 URL:https://incentiviperte.github.io/bando/ue-europa-creativa-traduzione-le
  tteraria-2027
 LOCATION:Europeo
+END:VEVENT
+BEGIN:VEVENT
+UID:fondo-energia-er-2026@incentiviperte.github.io
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Fondo Energia – Programma regionale FESR Emilia-Romagna 2021-2027
+DESCRIPTION:Termine prorogato dal Comitato di gestione del Fondo Multiscopo
+ : invio definitivo delle domande dalle ore 11:00 del 12 ottobre 2026 alle 
+ ore 12:00 del 28 gennaio 2027 (prima era il 30 novembre 2026)\, salvo chiu
+ sura anticipata per esaurimento fondi. Precaricamento in piattaforma dalle
+  ore 11:00 del 5 ottobre 2026.\nScheda: https://incentiviperte.github.io/b
+ ando/fondo-energia-er-2026
+URL:https://incentiviperte.github.io/bando/fondo-energia-er-2026
+LOCATION:Emilia-Romagna
+END:VEVENT
+BEGIN:VEVENT
+UID:lombardia-nuova-impresa-2026@incentiviperte.github.io
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Nuova Impresa 2026 – contributi per avviare una nuova impresa o u
+ n'attività autonoma
+DESCRIPTION:Domande dalle ore 10:00 del 30 aprile 2026 alle ore 12:00 del 2
+ 9 gennaio 2027 sulla piattaforma Restart di Infocamere (Unioncamere Lombar
+ dia)\, salvo chiusura anticipata per esaurimento della dotazione. Le spese
+  ammissibili devono essere sostenute e pagate entro il 31 dicembre 2026 (b
+ ando Unioncamere Lombardia).\nScheda: https://incentiviperte.github.io/ban
+ do/lombardia-nuova-impresa-2026
+URL:https://incentiviperte.github.io/bando/lombardia-nuova-impresa-2026
+LOCATION:Lombardia
+END:VEVENT
+BEGIN:VEVENT
+UID:basilicata-transizione-verde-2026@incentiviperte.github.io
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Fondo regionale per la Transizione Verde – contributi alle PMI pe
+ r rinnovabili\, accumuli ed efficienza energetica
+DESCRIPTION:Domande online dalle ore 12:00 del 1° dicembre 2026 alle ore 1
+ 2:00 del 30 gennaio 2027 (sessantesimo giorno dalla pubblicazione sul BUR 
+ n. 56 del 1/12/2026)\; selezione a graduatoria sulla base dei punteggi del
+ l'avviso.\nScheda: https://incentiviperte.github.io/bando/basilicata-trans
+ izione-verde-2026
+URL:https://incentiviperte.github.io/bando/basilicata-transizione-verde-202
+ 6
+LOCATION:Basilicata
 END:VEVENT
 BEGIN:VEVENT
 UID:cciaa-emilia-credito-confidi-2026@incentiviperte.github.io
@@ -488,6 +564,21 @@ URL:https://incentiviperte.github.io/bando/ue-europa-creativa-media-tv-onli
 LOCATION:Europeo
 END:VEVENT
 BEGIN:VEVENT
+UID:eic-pathfinder-open-2027@incentiviperte.github.io
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:EIC Pathfinder Open 2027
+DESCRIPTION:Procedura aperta dal 25/11/2026 (Funding & Tenders: stato Open)
+ . Stage 1 (proposta breve\, max 10 pagine + lettere di impegno dei partner
+ ): 25/02/2027 ore 17:00 Bruxelles. Stage 2 solo su invito dopo la valutazi
+ one Stage 1: 16/09/2027 ore 17:00 Bruxelles. Scadenze prorogabili fino a 2
+  mesi.\nScheda: https://incentiviperte.github.io/bando/eic-pathfinder-open
+ -2027
+URL:https://incentiviperte.github.io/bando/eic-pathfinder-open-2027
+LOCATION:Europeo
+END:VEVENT
+BEGIN:VEVENT
 UID:ue-europa-creativa-media-coproduzione-sviluppo-2027@incentiviperte.gith
  ub.io
 DTSTAMP:20261208T000000Z
@@ -544,6 +635,24 @@ DESCRIPTION:Domande dal 22/10/2026 al 22/04/2027 ore 17:00 (ora di Bruxelle
 URL:https://incentiviperte.github.io/bando/ue-europa-creativa-innovation-la
  b-2027
 LOCATION:Europeo
+END:VEVENT
+BEGIN:VEVENT
+UID:piemonte-fiere-artigiane-1-semestre-2027@incentiviperte.github.io
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Contributi alle imprese artigiane piemontesi per partecipare a even
+ ti fieristici – 1° semestre 2027
+DESCRIPTION:Domande sulla piattaforma ReStart dalle ore 11:00 del 30 ottobr
+ e 2026 alle ore 11:00 del 29 aprile 2027\, per le fiere dal 1° gennaio al
+  30 giugno 2027\; sportello in ordine cronologico fino a esaurimento delle
+  risorse\; chiusura anticipata possibile\, comunicata da Unioncamere Piemo
+ nte. Non pagare l'ente fiera prima di presentare la domanda.\nScheda: http
+ s://incentiviperte.github.io/bando/piemonte-fiere-artigiane-1-semestre-202
+ 7
+URL:https://incentiviperte.github.io/bando/piemonte-fiere-artigiane-1-semes
+ tre-2027
+LOCATION:Piemonte
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-internazionalizzazione-cciaa-2026@incentiviperte.github.io
@@ -734,6 +843,22 @@ DESCRIPTION:Termini di apertura dal 17 giugno 2026 al 30 giugno 2028\, fino
  b.io/bando/fvg-nuovaimpresa-2026
 URL:https://incentiviperte.github.io/bando/fvg-nuovaimpresa-2026
 LOCATION:Friuli-Venezia Giulia
+END:VEVENT
+BEGIN:VEVENT
+UID:lazio-finanziamenti-bei-conto-interessi-2026@incentiviperte.github.io
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20281003
+DTEND;VALUE=DATE:20281004
+SUMMARY:Finanziamenti con provvista BEI e contributo in conto interessi
+DESCRIPTION:Accesso ai contributi su GeCoWEB Plus dalle ore 12:00 del 23 no
+ vembre 2026 fino alle ore 17:00 del 3 ottobre 2028\, salvo chiusura antici
+ pata per esaurimento della dotazione. Pagina LazioInnova segnata «Aperto
+ ». L’accesso ai prestiti avviene tramite le banche assegnatarie della p
+ rovvista BEI.\nScheda: https://incentiviperte.github.io/bando/lazio-finanz
+ iamenti-bei-conto-interessi-2026
+URL:https://incentiviperte.github.io/bando/lazio-finanziamenti-bei-conto-in
+ teressi-2026
+LOCATION:Lazio
 END:VEVENT
 BEGIN:VEVENT
 UID:piemonte-digitalizzazione-efficientamento-2026@incentiviperte.github.io
