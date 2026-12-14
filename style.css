@@ -228,6 +228,7 @@ footer nav{margin-top:8px}
 .checkup-form .consensi{display:grid;gap:8px;margin:0}
 .checkup-form .consensi label{display:flex;align-items:flex-start;gap:8px;min-height:44px;font-weight:700}
 .checkup-form .consensi input{width:1.15rem;height:1.15rem;margin-top:.35rem;flex:0 0 auto}
+.checkup-form input:user-invalid,.checkup-form select:user-invalid,.checkup-form textarea:user-invalid{border-color:#9b1c1c}
 .btn:disabled,.checkup-form fieldset[disabled] .btn{opacity:.55;cursor:not-allowed}
 .checkup-form fieldset[disabled]{border:0;margin:0;padding:0;min-inline-size:0}
 main p,.faq p{text-align:justify;hyphens:none;-webkit-hyphens:none}
