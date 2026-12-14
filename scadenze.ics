@@ -5,21 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Scadenze bandi IncentiviPerTe
 BEGIN:VEVENT
-UID:assunzioni-montagna-er-2026@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Contributi all’assunzione nei territori montani e nelle aree inte
- rne
-DESCRIPTION:Dal 12/10/2026 ore 12:00 al 15/12/2026 ore 14:00\, salvo esauri
- mento\; Elixforms\nScheda: https://incentiviperte.github.io/bando/assunzio
- ni-montagna-er-2026
-URL:https://incentiviperte.github.io/bando/assunzioni-montagna-er-2026
-LOCATION:Emilia-Romagna
-END:VEVENT
-BEGIN:VEVENT
 UID:cciaa-arezzo-siena-export-2026-arezzo@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Bando Export 2026 – provincia di Arezzo
@@ -31,36 +18,8 @@ URL:https://incentiviperte.github.io/bando/cciaa-arezzo-siena-export-2026-a
 LOCATION:Toscana
 END:VEVENT
 BEGIN:VEVENT
-UID:cciaa-arezzo-siena-export-2026-siena@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Bando Export 2026 – provincia di Siena
-DESCRIPTION:Domande via PEC dal 12/03/2026 al 15/12/2026\, in ordine cronol
- ogico fino a esaurimento risorse\nScheda: https://incentiviperte.github.io
- /bando/cciaa-arezzo-siena-export-2026-siena
-URL:https://incentiviperte.github.io/bando/cciaa-arezzo-siena-export-2026-s
- iena
-LOCATION:Toscana
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-feampa-motori-2026@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:PN FEAMPA 2021/2027 – Intervento 112103 «Motori 2026» – Inves
- timenti per migliorare l’efficienza energetica e la mitigazione degli im
- patti sui cambiamenti climatici
-DESCRIPTION:Domande dal 15/10/2026 fino al 15/12/2026 sulla piattaforma web
-  indicata dalla pagina ufficiale. Dotazione 300.000 €\, DDS n. 158 del 1
- 4/10/2026. Intensità e spese: dato non ancora pubblicato.\nScheda: https:
- //incentiviperte.github.io/bando/marche-feampa-motori-2026
-URL:https://incentiviperte.github.io/bando/marche-feampa-motori-2026
-LOCATION:Marche
-END:VEVENT
-BEGIN:VEVENT
 UID:sicilia-ciclone-harry-frana-niscemi-2026@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Finanziamenti agevolati e contributi a fondo perduto per investimen
@@ -79,7 +38,7 @@ LOCATION:Sicilia
 END:VEVENT
 BEGIN:VEVENT
 UID:abruzzo-welfare-aziendale-fse@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Interventi di welfare aziendale – Regione Abruzzo (FSE+)
@@ -91,7 +50,7 @@ LOCATION:Abruzzo
 END:VEVENT
 BEGIN:VEVENT
 UID:toscana-internazionalizzazione-pmi-export-2026@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Contributi per l’internazionalizzazione delle imprese: bando 2026
@@ -106,7 +65,7 @@ LOCATION:Toscana
 END:VEVENT
 BEGIN:VEVENT
 UID:piemonte-obbligazioni-pmi-2026@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Abbattimento oneri emissione obbligazioni PMI e mid-cap
@@ -118,7 +77,7 @@ LOCATION:Piemonte
 END:VEVENT
 BEGIN:VEVENT
 UID:sviluppo-competenze-pmi-sud-2026@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Sviluppo competenze – formazione del personale delle PMI del Mezz
@@ -131,7 +90,7 @@ LOCATION:Nazionali
 END:VEVENT
 BEGIN:VEVENT
 UID:lazio-capacita-manageriali-imprese-2026@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Avviso per il rafforzamento delle capacità manageriali delle impre
@@ -147,7 +106,7 @@ LOCATION:Lazio
 END:VEVENT
 BEGIN:VEVENT
 UID:calabria-feeri@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:FEERI – Fondo efficienza energetica e rinnovabili per le imprese 
@@ -160,7 +119,7 @@ LOCATION:Calabria
 END:VEVENT
 BEGIN:VEVENT
 UID:basilicata-formazione-continua-imprese@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Formazione continua 2024-2027 – Imprese (Basilicata)
@@ -173,7 +132,7 @@ LOCATION:Basilicata
 END:VEVENT
 BEGIN:VEVENT
 UID:cciaa-firenze-nuove-imprese-2026@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Contributi alle nuove imprese della città metropolitana di Firenze
@@ -185,22 +144,8 @@ URL:https://incentiviperte.github.io/bando/cciaa-firenze-nuove-imprese-2026
 LOCATION:Toscana
 END:VEVENT
 BEGIN:VEVENT
-UID:cciaa-firenze-sicurezza-sedi-2026@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Sicurezza delle sedi aziendali – 2026 (città metropolitana di Fi
- renze)
-DESCRIPTION:Dalle 12:00 del 09/04/2026 alle 16:00 del 31/12/2026\, salvo es
- aurimento fondi (piattaforma ReStart)\nScheda: https://incentiviperte.gith
- ub.io/bando/cciaa-firenze-sicurezza-sedi-2026
-URL:https://incentiviperte.github.io/bando/cciaa-firenze-sicurezza-sedi-202
- 6
-LOCATION:Toscana
-END:VEVENT
-BEGIN:VEVENT
 UID:cciaa-firenze-turismo-sostenibile-2026@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Transizione sostenibile delle MPMI turistiche della città metropol
@@ -214,7 +159,7 @@ LOCATION:Toscana
 END:VEVENT
 BEGIN:VEVENT
 UID:efficienza-energetica-2026-umbria@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Bando Efficienza Energetica 2026
@@ -226,7 +171,7 @@ LOCATION:Umbria
 END:VEVENT
 BEGIN:VEVENT
 UID:fonti-rinnovabili-2026-umbria@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Bando Fonti Rinnovabili 2026
@@ -237,7 +182,7 @@ LOCATION:Umbria
 END:VEVENT
 BEGIN:VEVENT
 UID:fvg-artigianato-tipico-2026@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Contributi alle imprese artigiane – Linea Artigianato Tipico (Edi
@@ -250,7 +195,7 @@ LOCATION:Friuli-Venezia Giulia
 END:VEVENT
 BEGIN:VEVENT
 UID:igp-artigianato-toscana-2026@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Registrazione IGP di prodotti artigianali e industriali
@@ -261,24 +206,8 @@ URL:https://incentiviperte.github.io/bando/igp-artigianato-toscana-2026
 LOCATION:Toscana
 END:VEVENT
 BEGIN:VEVENT
-UID:lazio-sostituzione-veicoli-commerciali-inquinanti@incentiviperte.github
- .io
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Avviso Sostituzione Veicoli Commerciali Inquinanti
-DESCRIPTION:Domande su GeCoWEB Plus dalle ore 12:00 del 1° dicembre 2025 e
- d entro il 31 dicembre 2026 (scadenza modificata con determinazione n. G04
- 122 del 30/03/2026). L’ora del 31/12/2026 non è indicata sulla scheda u
- fficiale.\nScheda: https://incentiviperte.github.io/bando/lazio-sostituzio
- ne-veicoli-commerciali-inquinanti
-URL:https://incentiviperte.github.io/bando/lazio-sostituzione-veicoli-comme
- rciali-inquinanti
-LOCATION:Lazio
-END:VEVENT
-BEGIN:VEVENT
 UID:liguria-entroterra-nuove-attivita-2026@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Entroterra. Bando sperimentale per l’insediamento di nuove attivi
@@ -296,7 +225,7 @@ LOCATION:Liguria
 END:VEVENT
 BEGIN:VEVENT
 UID:vda-efficientamento-energetico-imprese-fesr@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Avviso per la realizzazione di interventi per l’efficientamento e
@@ -313,7 +242,7 @@ LOCATION:Valle d'Aosta
 END:VEVENT
 BEGIN:VEVENT
 UID:eccc-digital-europe-ai4sme-2027@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Digital Europe – cybersicurezza delle PMI con soluzioni AI (DIGIT
@@ -325,9 +254,25 @@ URL:https://incentiviperte.github.io/bando/eccc-digital-europe-ai4sme-2027
 LOCATION:Europeo
 END:VEVENT
 BEGIN:VEVENT
+UID:marche-feampa-motori-2026@incentiviperte.github.io
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:PN FEAMPA 2021/2027 – Intervento 112103 «Motori 2026» – Inves
+ timenti per migliorare l’efficienza energetica e la mitigazione degli im
+ patti sui cambiamenti climatici
+DESCRIPTION:Domande dal 15/10/2026 al 14/01/2027 (scadenza prorogata con DD
+ S n. 203 del 09/12/2026) sulla piattaforma web indicata dalla pagina uffic
+ iale. Dotazione 300.000 €\, DDS n. 158 del 14/10/2026. Intensità e spes
+ e: dato non ancora pubblicato.\nScheda: https://incentiviperte.github.io/b
+ ando/marche-feampa-motori-2026
+URL:https://incentiviperte.github.io/bando/marche-feampa-motori-2026
+LOCATION:Marche
+END:VEVENT
+BEGIN:VEVENT
 UID:ue-europa-creativa-media-strumenti-modelli-business-2027@incentiviperte
  .github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Europa creativa MEDIA – strumenti innovativi e modelli di busines
@@ -342,7 +287,7 @@ LOCATION:Europeo
 END:VEVENT
 BEGIN:VEVENT
 UID:veneto-imprese-culturali-creative-1311a-2026@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Imprese culturali\, creative e dell’audiovisivo – consolidament
@@ -356,7 +301,7 @@ LOCATION:Veneto
 END:VEVENT
 BEGIN:VEVENT
 UID:cciaa-romagna-fondo-energia-2026@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Intervento straordinario Fondo Energia Imprese – 2026 (Forlì-Ces
@@ -369,7 +314,7 @@ LOCATION:Emilia-Romagna
 END:VEVENT
 BEGIN:VEVENT
 UID:voucher-cloud-cybersecurity-2026@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Voucher Cloud & Cybersecurity per PMI e lavoratori autonomi
@@ -384,7 +329,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ue-europa-creativa-media-films-on-the-move-2027@incentiviperte.github.i
  o
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Europa creativa MEDIA – Films on the Move\, distribuzione di film
@@ -400,7 +345,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cciaa-ferrara-ravenna-competitivita-imprese-giovanili-2026@incentiviper
  te.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Piano Giovani: competitività delle imprese giovanili – 2026 (Fer
@@ -415,7 +360,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cciaa-ferrara-ravenna-creazione-imprese-giovanili-2026@incentiviperte.g
  ithub.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Piano Giovani: creazione di imprese giovanili – 2026 (Ferrara e R
@@ -429,7 +374,7 @@ LOCATION:Emilia-Romagna
 END:VEVENT
 BEGIN:VEVENT
 UID:ue-europa-creativa-traduzione-letteraria-2027@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Europa creativa Cultura – circolazione di opere letterarie europe
@@ -443,7 +388,7 @@ LOCATION:Europeo
 END:VEVENT
 BEGIN:VEVENT
 UID:fondo-energia-er-2026@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Fondo Energia – Programma regionale FESR Emilia-Romagna 2021-2027
@@ -458,7 +403,7 @@ LOCATION:Emilia-Romagna
 END:VEVENT
 BEGIN:VEVENT
 UID:lombardia-nuova-impresa-2026@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Nuova Impresa 2026 – contributi per avviare una nuova impresa o u
@@ -474,7 +419,7 @@ LOCATION:Lombardia
 END:VEVENT
 BEGIN:VEVENT
 UID:basilicata-transizione-verde-2026@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Fondo regionale per la Transizione Verde – contributi alle PMI pe
@@ -490,7 +435,7 @@ LOCATION:Basilicata
 END:VEVENT
 BEGIN:VEVENT
 UID:cciaa-emilia-credito-confidi-2026@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Bando a sostegno dell'accesso al credito tramite i Confidi – CF26
@@ -504,7 +449,7 @@ LOCATION:Emilia-Romagna
 END:VEVENT
 BEGIN:VEVENT
 UID:ue-europa-creativa-media-videogiochi-2027@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Europa creativa MEDIA – videogiochi e contenuti immersivi europei
@@ -518,7 +463,7 @@ LOCATION:Europeo
 END:VEVENT
 BEGIN:VEVENT
 UID:ue-horizon-ftri-tecnologie-industriali-2027@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Orizzonte Europa – Fast Track to Research and Innovation per tecn
@@ -534,7 +479,7 @@ LOCATION:Europeo
 END:VEVENT
 BEGIN:VEVENT
 UID:ue-horizon-proof-of-market-2027@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Orizzonte Europa – «Proof of market» per valorizzare i risultat
@@ -549,7 +494,7 @@ LOCATION:Europeo
 END:VEVENT
 BEGIN:VEVENT
 UID:ue-europa-creativa-media-tv-online-2027@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Europa creativa MEDIA – produzione di contenuti TV e online (CREA
@@ -564,8 +509,23 @@ URL:https://incentiviperte.github.io/bando/ue-europa-creativa-media-tv-onli
 LOCATION:Europeo
 END:VEVENT
 BEGIN:VEVENT
+UID:assunzioni-montagna-er-2026@incentiviperte.github.io
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Contributi all’assunzione nei territori montani e nelle aree inte
+ rne
+DESCRIPTION:Dal 12/10/2026 ore 12:00 al 15/02/2027 ore 14:00 (termine proro
+ gato con Determinazione n. 24107 del 09/12/2026)\, salvo chiusura anticipa
+ ta per esaurimento delle risorse\; domande solo sulla piattaforma Elixform
+ s\nScheda: https://incentiviperte.github.io/bando/assunzioni-montagna-er-2
+ 026
+URL:https://incentiviperte.github.io/bando/assunzioni-montagna-er-2026
+LOCATION:Emilia-Romagna
+END:VEVENT
+BEGIN:VEVENT
 UID:eic-pathfinder-open-2027@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:EIC Pathfinder Open 2027
@@ -581,7 +541,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ue-europa-creativa-media-coproduzione-sviluppo-2027@incentiviperte.gith
  ub.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Europa creativa MEDIA – co-sviluppo europeo di opere audiovisive 
@@ -595,8 +555,35 @@ URL:https://incentiviperte.github.io/bando/ue-europa-creativa-media-coprodu
 LOCATION:Europeo
 END:VEVENT
 BEGIN:VEVENT
+UID:ue-europa-creativa-media-festival-2027@incentiviperte.github.io
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Europa creativa MEDIA – festival audiovisivi europei (CREA-MEDIA-
+ 2027-FEST)
+DESCRIPTION:Scadenza unica: 11/03/2027 ore 17:00 (ora di Bruxelles)\, sul F
+ unding & Tenders Portal.\nScheda: https://incentiviperte.github.io/bando/u
+ e-europa-creativa-media-festival-2027
+URL:https://incentiviperte.github.io/bando/ue-europa-creativa-media-festiva
+ l-2027
+LOCATION:Europeo
+END:VEVENT
+BEGIN:VEVENT
+UID:ue-innovation-fund-2026-pmi@incentiviperte.github.io
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Innovation Fund 2026 – bando per le PMI (INNOVFUND-2026-SME)
+DESCRIPTION:Due scadenze sul Funding & Tenders Portal: 23/03/2027 ore 17:00
+  e 23/09/2027 ore 17:00 (ora di Bruxelles). In catalogo la prima scadenza.
+ \nScheda: https://incentiviperte.github.io/bando/ue-innovation-fund-2026-p
+ mi
+URL:https://incentiviperte.github.io/bando/ue-innovation-fund-2026-pmi
+LOCATION:Europeo
+END:VEVENT
+BEGIN:VEVENT
 UID:cciaa-ferrara-ravenna-credito-confidi-2026@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Bando a sostegno dell'accesso al credito tramite i Confidi – 26CF
@@ -611,7 +598,7 @@ LOCATION:Emilia-Romagna
 END:VEVENT
 BEGIN:VEVENT
 UID:eureca-er-tutti-settori-2026@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:EuReCa – contributo in conto interessi per gli investimenti delle
@@ -623,8 +610,23 @@ URL:https://incentiviperte.github.io/bando/eureca-er-tutti-settori-2026
 LOCATION:Emilia-Romagna
 END:VEVENT
 BEGIN:VEVENT
+UID:ue-europa-creativa-media-distribuzione-film-2027@incentiviperte.github.
+ io
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Europa creativa MEDIA – distribuzione cinematografica europea (CR
+ EA-MEDIA-2027-FILMDIST)
+DESCRIPTION:Scadenza unica: 08/04/2027 ore 17:00 (ora di Bruxelles)\, sul F
+ unding & Tenders Portal.\nScheda: https://incentiviperte.github.io/bando/u
+ e-europa-creativa-media-distribuzione-film-2027
+URL:https://incentiviperte.github.io/bando/ue-europa-creativa-media-distrib
+ uzione-film-2027
+LOCATION:Europeo
+END:VEVENT
+BEGIN:VEVENT
 UID:ue-europa-creativa-innovation-lab-2027@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:Europa creativa – Creative Innovation Lab (CREA-CROSS-2027-INNOVL
@@ -638,7 +640,7 @@ LOCATION:Europeo
 END:VEVENT
 BEGIN:VEVENT
 UID:piemonte-fiere-artigiane-1-semestre-2027@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:Contributi alle imprese artigiane piemontesi per partecipare a even
@@ -656,7 +658,7 @@ LOCATION:Piemonte
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-internazionalizzazione-cciaa-2026@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:Supporto integrato all’internazionalizzazione 2026 – Regione Ma
@@ -670,7 +672,7 @@ LOCATION:Marche
 END:VEVENT
 BEGIN:VEVENT
 UID:molise-step-2026@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:Avviso STEP Molise – tecnologie digitali\, deep tech\, pulite e b
@@ -682,7 +684,7 @@ LOCATION:Molise
 END:VEVENT
 BEGIN:VEVENT
 UID:toscana-disabilita-assunzioni-2026-2027@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270518
 SUMMARY:Fondo regionale per l'occupazione delle persone con disabilità 202
@@ -697,7 +699,7 @@ LOCATION:Toscana
 END:VEVENT
 BEGIN:VEVENT
 UID:basilicata-basilavoro-2-2026@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Avviso pubblico #Basilavoro 2.0 – Incentivi alle imprese per l’
@@ -711,7 +713,7 @@ LOCATION:Basilicata
 END:VEVENT
 BEGIN:VEVENT
 UID:lombardia-competenze-innovazione-ii-2026@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Bando Competenze & Innovazione – II Edizione
@@ -729,7 +731,7 @@ LOCATION:Lombardia
 END:VEVENT
 BEGIN:VEVENT
 UID:sardegna-fondo-competitivita-imprese-2026@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Avviso per la selezione di Piani di investimenti da finanziare attr
@@ -749,7 +751,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:trento-fare-impresa-desertificazione-commerciale-2026@incentiviperte.gi
  thub.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Bando Fare impresa in aree a rischio desertificazione commerciale 
@@ -765,7 +767,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:toscana-welfare-aziendale-conciliazione-2026-2027@incentiviperte.github
  .io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271030
 DTEND;VALUE=DATE:20271031
 SUMMARY:Avviso pubblico 2026-2027 per il finanziamento di piani di welfare 
@@ -782,7 +784,7 @@ LOCATION:Toscana
 END:VEVENT
 BEGIN:VEVENT
 UID:giovani-attivita-professionali-lazio-2026@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271110
 DTEND;VALUE=DATE:20271111
 SUMMARY:Giovani Attività Professionali 2026
@@ -794,8 +796,22 @@ URL:https://incentiviperte.github.io/bando/giovani-attivita-professionali-l
 LOCATION:Lazio
 END:VEVENT
 BEGIN:VEVENT
+UID:ue-eic-step-scale-up-2027@incentiviperte.github.io
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:EIC STEP Scale Up 2027 – investimenti in capitale per scale-up (H
+ ORIZON-EIC-2027-STEP)
+DESCRIPTION:Procedura aperta dal 18/11/2026 sul Funding & Tenders Portal co
+ n modello continuo\; data finale indicata 24/11/2027. L’ora della data f
+ inale va letta sul portale.\nScheda: https://incentiviperte.github.io/band
+ o/ue-eic-step-scale-up-2027
+URL:https://incentiviperte.github.io/bando/ue-eic-step-scale-up-2027
+LOCATION:Europeo
+END:VEVENT
+BEGIN:VEVENT
 UID:liguria-quota-liguria@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271230
 DTEND;VALUE=DATE:20271231
 SUMMARY:Quota Liguria – contributi per la quotazione delle PMI
@@ -806,7 +822,7 @@ LOCATION:Liguria
 END:VEVENT
 BEGIN:VEVENT
 UID:basilicata-basilstep-tirocini-lavoro-2026@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271231
 DTEND;VALUE=DATE:20280101
 SUMMARY:Avviso pubblico #BASILSTEP Tirocini e Lavoro
@@ -820,7 +836,7 @@ LOCATION:Basilicata
 END:VEVENT
 BEGIN:VEVENT
 UID:basilicata-pronti-export-2026@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271231
 DTEND;VALUE=DATE:20280101
 SUMMARY:Avviso pubblico Pronti per l’Export – misure di internazionaliz
@@ -832,8 +848,24 @@ URL:https://incentiviperte.github.io/bando/basilicata-pronti-export-2026
 LOCATION:Basilicata
 END:VEVENT
 BEGIN:VEVENT
+UID:lazio-sostituzione-veicoli-commerciali-inquinanti@incentiviperte.github
+ .io
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Avviso Sostituzione Veicoli Commerciali Inquinanti
+DESCRIPTION:Domande su GeCoWEB Plus dalle ore 12:00 del 1° dicembre 2025 a
+ lle ore 17:00 del 31 dicembre 2027 (scadenza prorogata con Determinazione 
+ n. G17174 del 2 dicembre 2026)\, a sportello in ordine cronologico.\nSched
+ a: https://incentiviperte.github.io/bando/lazio-sostituzione-veicoli-comme
+ rciali-inquinanti
+URL:https://incentiviperte.github.io/bando/lazio-sostituzione-veicoli-comme
+ rciali-inquinanti
+LOCATION:Lazio
+END:VEVENT
+BEGIN:VEVENT
 UID:fvg-nuovaimpresa-2026@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20280630
 DTEND;VALUE=DATE:20280701
 SUMMARY:NuovaImpresa FVG (FSE+ 2021-2027)
@@ -846,7 +878,7 @@ LOCATION:Friuli-Venezia Giulia
 END:VEVENT
 BEGIN:VEVENT
 UID:lazio-finanziamenti-bei-conto-interessi-2026@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20281003
 DTEND;VALUE=DATE:20281004
 SUMMARY:Finanziamenti con provvista BEI e contributo in conto interessi
@@ -862,7 +894,7 @@ LOCATION:Lazio
 END:VEVENT
 BEGIN:VEVENT
 UID:piemonte-digitalizzazione-efficientamento-2026@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20281029
 DTEND;VALUE=DATE:20281030
 SUMMARY:Digitalizzazione e efficientamento produttivo delle imprese 2026
@@ -876,7 +908,7 @@ LOCATION:Piemonte
 END:VEVENT
 BEGIN:VEVENT
 UID:vda-voucher-borse-ricerca@incentiviperte.github.io
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20291231
 DTEND;VALUE=DATE:20300101
 SUMMARY:Avviso pubblico – Assegnazione di voucher per borse di ricerca a 
