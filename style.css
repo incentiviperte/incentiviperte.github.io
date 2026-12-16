@@ -177,7 +177,8 @@ nav.crumb li+li::before{content:"›";color:var(--m);margin:0 6px}
 footer{background:#111827;color:#e5e7eb;font-size:15px;padding:28px 0}
 footer a{color:#fff}
 footer ul{list-style:none;padding:0;margin:4px 0 0;display:flex;flex-wrap:wrap;gap:0 14px}
-footer li a{min-height:44px;display:inline-flex;align-items:center}
+footer li{min-width:0;max-width:100%}
+footer li a{min-height:44px;display:flex;align-items:center;max-width:100%;overflow-wrap:anywhere}
 footer p{margin:10px 0}
 footer nav{margin-top:8px}
 .firma-autore{display:flex;justify-content:flex-end;margin:12px 0 0;opacity:.55}
@@ -185,7 +186,7 @@ footer nav{margin-top:8px}
 @media(max-width:600px){
   .hero{padding:28px 0 24px}
   .hero-actions{flex-direction:column;align-items:stretch}
-  .hero-actions .btn,.spc .btn,.offer .btn,.sponsor-in .btn{width:100%}
+  .hero-actions .btn,.spc .btn,.offer .btn,.sponsor-in .btn,.no-print .btn{width:100%}
   .sponsor-in .contact-links{flex-direction:column;align-items:stretch}
   footer ul{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
 }
@@ -233,4 +234,16 @@ footer nav{margin-top:8px}
 .checkup-form fieldset[disabled]{border:0;margin:0;padding:0;min-inline-size:0}
 main p,.faq p{text-align:justify;hyphens:none;-webkit-hyphens:none}
 .card p,.sp p,.filters p,p.upd,p.fonte,p.hero-actions,p.contact-links,p.cal-actions,p.row,p.lab,p.costo,p.fine,p.imp,p.launch,p.pay-amt,p.count,p.amt,p.sum,p.spt,p.spazio-nota,p.spp,.btn{text-align:left;hyphens:none;-webkit-hyphens:none}
+.risultati{list-style:none;padding:0;margin:12px 0;display:grid;gap:8px}
+.risultati li{min-width:0;background:#fff;border:1px solid var(--l);border-radius:12px;padding:12px 14px}
+.risultati a{display:flex;align-items:center;min-height:44px;font-weight:800}
+.risultati span{display:block;color:var(--m)}
+.no-print .btn{max-width:100%}
+@media print{
+  header.top,footer,.skip,.no-print,.sp,.related,.fpef,.bando-checkup,.checkup-ask,.firma-autore,details.menu{display:none !important}
+  body,main{background:#fff}
+  .box{border:0}
+  a{overflow-wrap:anywhere}
+  a[href^="http"]::after{content:" (" attr(href) ")";font-weight:400;font-size:12px}
+}
 @media(max-width:700px){ul.voci li>a,ol.scadenze a,aside.fpef p.row>a:not(.btn){display:block;min-height:44px;padding:10px 0;max-width:100%;min-width:0;overflow-wrap:anywhere}ul.voci li+li{margin-top:8px}a.tag{min-height:44px;padding:8px 12px}.badge,.tag,.card .meta,.scadenze small,.official small{font-size:16px}}
