@@ -238,6 +238,28 @@ main p,.faq p{text-align:justify;hyphens:none;-webkit-hyphens:none}
 .risultati li{min-width:0;background:#fff;border:1px solid var(--l);border-radius:12px;padding:12px 14px}
 .risultati a{display:flex;align-items:center;min-height:44px;font-weight:800}
 .risultati span{display:block;color:var(--m)}
+.selettore{min-width:0;max-width:100%}
+.selettore p{text-align:justify;hyphens:none;-webkit-hyphens:none}
+.selettore-passi{display:grid;gap:16px;margin:16px 0}
+.selettore fieldset{border:1px solid var(--l);border-radius:12px;margin:0;padding:12px;min-width:0;background:#fff}
+.selettore legend{font-weight:800;padding:0 4px}
+.selettore-pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.selettore-pills button{min-height:44px;min-width:44px;padding:10px 14px;border:1px solid #5c6b82;border-radius:999px;background:#fff;color:var(--t);font:inherit;font-weight:700;cursor:pointer;max-width:100%}
+.selettore-pills button[aria-pressed="true"]{background:var(--b);border-color:var(--b);color:#fff}
+.selettore-layout{display:grid;gap:18px;align-items:start}
+.selettore-esito{min-width:0;background:#fff;border:1px solid var(--l);border-radius:14px;padding:16px}
+.selettore-scheda{min-width:0;background:#f8fafc;border:1px solid var(--l);border-radius:12px;padding:12px 14px}
+.selettore-scheda h3{margin:0 0 6px;font-size:1.05rem}
+.selettore-scheda h3 a{display:flex;align-items:center;min-height:44px}
+.selettore-scheda p{margin:6px 0;text-align:left;hyphens:none;-webkit-hyphens:none}
+.selettore-azioni{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.selettore-azioni .btn{min-height:44px}
+#selettore-nazionali{min-height:44px}
+#selettore-nazionali[aria-pressed="true"]{background:var(--b);color:#fff;border-color:var(--b)}
+#selettore-nazionali[aria-pressed="false"]{background:#fff;color:var(--t);border-color:#5c6b82}
+.selettore-ampio{margin-top:12px;padding:12px 14px;border:1px solid var(--b);border-radius:12px;background:#F4FAF7}
+@media(min-width:900px){.selettore-layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:600px){.selettore p{text-align:left;hyphens:none;-webkit-hyphens:none}.selettore-azioni{flex-direction:column;align-items:stretch}.selettore-azioni .btn{width:100%}}
 .no-print .btn{max-width:100%}
 @media print{
   header.top,footer,.skip,.no-print,.sp,.related,.fpef,.bando-checkup,.checkup-ask,.firma-autore,details.menu{display:none !important}
