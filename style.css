@@ -233,7 +233,7 @@ footer nav{margin-top:8px}
 .btn:disabled,.checkup-form fieldset[disabled] .btn{opacity:.55;cursor:not-allowed}
 .checkup-form fieldset[disabled]{border:0;margin:0;padding:0;min-inline-size:0}
 main p,.faq p{text-align:justify;hyphens:none;-webkit-hyphens:none}
-.card p,.sp p,.filters p,p.upd,p.fonte,p.hero-actions,p.contact-links,p.cal-actions,p.row,p.lab,p.costo,p.fine,p.imp,p.launch,p.pay-amt,p.count,p.amt,p.spt,p.spazio-nota,p.spp,.btn{text-align:left;hyphens:none;-webkit-hyphens:none}
+.card p,.sp p,.filters p,p.upd,p.fonte,p.hero-actions,p.video-invito,p.contact-links,p.cal-actions,p.row,p.lab,p.costo,p.fine,p.imp,p.launch,p.pay-amt,p.count,p.amt,p.spt,p.spazio-nota,p.spp,.btn{text-align:left;hyphens:none;-webkit-hyphens:none}
 .card p.sum{text-align:justify;hyphens:none;-webkit-hyphens:none;overflow-wrap:break-word}
 .risultati{list-style:none;padding:0;margin:12px 0;display:grid;gap:8px}
 .risultati li{min-width:0;background:#fff;border:1px solid var(--l);border-radius:12px;padding:12px 14px}
@@ -281,23 +281,27 @@ main p,.faq p{text-align:justify;hyphens:none;-webkit-hyphens:none}
 @media(min-width:900px){.selettore-layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 @media(max-width:600px){.selettore-azioni{flex-direction:column;align-items:stretch}.selettore-azioni .btn{width:100%}}
 .no-print .btn{max-width:100%}
-.video-guida{display:grid;gap:16px 28px;align-items:center;margin:4px 0 20px;min-width:0;max-width:100%}
-.video-guida-testo{min-width:0}
-.video-guida h2{margin-top:0}
+.video-guida{display:grid;gap:14px 20px;align-items:center;margin:4px 0 20px;min-width:0;max-width:100%}
+.video-guida-testo{min-width:0;max-width:28rem}
+.video-guida h2{margin-top:0;font-size:1.3rem}
 .video-guida p{margin:0}
+.video-passi{margin:10px 0 0;padding:0 0 0 1.2rem}
+.video-passi li{margin:4px 0}
+.video-invito{margin:12px 0 0}
+.video-invito .btn{min-height:44px}
 .video-riquadro{min-width:0;width:min(360px,100%);max-width:100%;justify-self:center}
 .video-telaio{position:relative;width:100%;aspect-ratio:9/16;background:#0A5A44;border-radius:14px;overflow:hidden}
 .video-cerca,.video-copertina{display:block;width:100%;height:100%;object-fit:contain;object-position:center;background:#0A5A44}
-.video-copertina{position:absolute;inset:0}
+.video-copertina{position:absolute;inset:0;cursor:pointer}
 .video-copertina:not([src]){opacity:0}
-.video-avvio{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;width:64px;height:64px;min-width:44px;min-height:44px;border:0;border-radius:50%;background:#fff;color:var(--bd);cursor:pointer;box-shadow:0 4px 16px #0004}
-.video-avvio span{display:block;width:0;height:0;border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent var(--bd);margin-left:4px}
 .video-comandi{display:flex;align-items:center;gap:8px;margin-top:8px;width:100%}
 .video-comandi[hidden]{display:none}
 .video-tasto{flex:0 0 auto;min-width:44px;min-height:44px;padding:8px 12px;border:1px solid #5c6b82;border-radius:10px;background:#fff;color:var(--t);font:inherit;font-weight:800;cursor:pointer}
+.video-play{background:var(--b);border-color:var(--b);color:#fff}
+.video-play:hover{background:var(--bd);border-color:var(--bd);color:#fff}
 .video-avanzamento{flex:1 1 auto;min-width:0;min-height:44px;accent-color:var(--b)}
-.video-guida.has-started .video-copertina,.video-guida.has-started .video-avvio,.video-guida.is-playing .video-avvio{display:none}
-@media(min-width:800px){.video-guida{grid-template-columns:minmax(0,1fr) minmax(300px,360px)}.video-riquadro{justify-self:end}}
+.video-guida.has-started .video-copertina{display:none}
+@media(min-width:800px){.video-guida{grid-template-columns:minmax(0,28rem) minmax(300px,360px);justify-content:start;width:fit-content;max-width:100%}.video-riquadro{justify-self:start}}
 @media print{
   header.top,footer,.skip,.no-print,.sp,.related,.fpef,.bando-checkup,.checkup-ask,.firma-autore,details.menu{display:none !important}
   body,main{background:#fff}
