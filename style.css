@@ -237,10 +237,25 @@ main p,.faq p{text-align:justify;hyphens:none;-webkit-hyphens:none}
 .risultati{list-style:none;padding:0;margin:12px 0;display:grid;gap:8px}
 .risultati li{min-width:0;background:#fff;border:1px solid var(--l);border-radius:12px;padding:12px 14px}
 .risultati a{display:flex;align-items:center;min-height:44px;font-weight:800}
-.tabella-bandi{width:100%;max-width:100%;margin:12px 0;overflow-x:auto}
+.tabella-bandi{width:100%;max-width:100%;margin:12px 0}
 .tabella-bandi table{width:100%;border-collapse:collapse;table-layout:fixed}
-.tabella-bandi th,.tabella-bandi td{border:1px solid var(--l);padding:8px 10px;text-align:left;vertical-align:top;overflow-wrap:anywhere;hyphens:none;-webkit-hyphens:none}
+.tabella-bandi th,.tabella-bandi td{border:1px solid var(--l);padding:8px 10px;text-align:left;vertical-align:top;overflow-wrap:break-word;hyphens:none;-webkit-hyphens:none}
 .tabella-bandi a{display:inline-flex;align-items:center;min-height:44px;font-weight:800}
+@media(min-width:700px){
+.tabella-bandi th:nth-child(1),.tabella-bandi td:nth-child(1){width:27%}
+.tabella-bandi th:nth-child(2),.tabella-bandi td:nth-child(2){width:16%}
+.tabella-bandi th:nth-child(3),.tabella-bandi td:nth-child(3){width:15%}
+.tabella-bandi th:nth-child(4),.tabella-bandi td:nth-child(4){width:30%}
+.tabella-bandi th:nth-child(5),.tabella-bandi td:nth-child(5){width:12%;white-space:nowrap}
+}
+@media(max-width:699px){
+.tabella-bandi table,.tabella-bandi tbody,.tabella-bandi tr,.tabella-bandi td{display:block;width:100%;max-width:100%}
+.tabella-bandi thead{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.tabella-bandi tr{margin:0 0 12px;padding:10px 12px;background:#fff;border:1px solid var(--l);border-radius:12px}
+.tabella-bandi td{border:0;padding:6px 0;white-space:normal}
+.tabella-bandi td+td{border-top:1px solid var(--l)}
+.tabella-bandi td::before{content:attr(data-label);display:block;font-weight:800;color:var(--m);font-size:13px;margin-bottom:2px}
+}
 .risultati span{display:block;color:var(--m)}
 .selettore{min-width:0;max-width:100%}
 .selettore p{text-align:justify;hyphens:none;-webkit-hyphens:none}
