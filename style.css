@@ -281,6 +281,23 @@ main p,.faq p{text-align:justify;hyphens:none;-webkit-hyphens:none}
 @media(min-width:900px){.selettore-layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 @media(max-width:600px){.selettore-azioni{flex-direction:column;align-items:stretch}.selettore-azioni .btn{width:100%}}
 .no-print .btn{max-width:100%}
+.video-guida{display:grid;gap:16px 28px;align-items:center;margin:4px 0 20px;min-width:0;max-width:100%}
+.video-guida-testo{min-width:0}
+.video-guida h2{margin-top:0}
+.video-guida p{margin:0}
+.video-riquadro{min-width:0;width:min(360px,100%);max-width:100%;justify-self:center}
+.video-telaio{position:relative;width:100%;aspect-ratio:9/16;background:#0A5A44;border-radius:14px;overflow:hidden}
+.video-cerca,.video-copertina{display:block;width:100%;height:100%;object-fit:contain;object-position:center;background:#0A5A44}
+.video-copertina{position:absolute;inset:0}
+.video-copertina:not([src]){opacity:0}
+.video-avvio{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;width:64px;height:64px;min-width:44px;min-height:44px;border:0;border-radius:50%;background:#fff;color:var(--bd);cursor:pointer;box-shadow:0 4px 16px #0004}
+.video-avvio span{display:block;width:0;height:0;border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent var(--bd);margin-left:4px}
+.video-comandi{display:flex;align-items:center;gap:8px;margin-top:8px;width:100%}
+.video-comandi[hidden]{display:none}
+.video-tasto{flex:0 0 auto;min-width:44px;min-height:44px;padding:8px 12px;border:1px solid #5c6b82;border-radius:10px;background:#fff;color:var(--t);font:inherit;font-weight:800;cursor:pointer}
+.video-avanzamento{flex:1 1 auto;min-width:0;min-height:44px;accent-color:var(--b)}
+.video-guida.has-started .video-copertina,.video-guida.has-started .video-avvio,.video-guida.is-playing .video-avvio{display:none}
+@media(min-width:800px){.video-guida{grid-template-columns:minmax(0,1fr) minmax(300px,360px)}.video-riquadro{justify-self:end}}
 @media print{
   header.top,footer,.skip,.no-print,.sp,.related,.fpef,.bando-checkup,.checkup-ask,.firma-autore,details.menu{display:none !important}
   body,main{background:#fff}
