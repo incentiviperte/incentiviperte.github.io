@@ -237,6 +237,10 @@ main p,.faq p{text-align:justify;hyphens:none;-webkit-hyphens:none}
 .risultati{list-style:none;padding:0;margin:12px 0;display:grid;gap:8px}
 .risultati li{min-width:0;background:#fff;border:1px solid var(--l);border-radius:12px;padding:12px 14px}
 .risultati a{display:flex;align-items:center;min-height:44px;font-weight:800}
+.tabella-bandi{width:100%;max-width:100%;margin:12px 0;overflow-x:auto}
+.tabella-bandi table{width:100%;border-collapse:collapse;table-layout:fixed}
+.tabella-bandi th,.tabella-bandi td{border:1px solid var(--l);padding:8px 10px;text-align:left;vertical-align:top;overflow-wrap:anywhere;hyphens:none;-webkit-hyphens:none}
+.tabella-bandi a{display:inline-flex;align-items:center;min-height:44px;font-weight:800}
 .risultati span{display:block;color:var(--m)}
 .selettore{min-width:0;max-width:100%}
 .selettore p{text-align:justify;hyphens:none;-webkit-hyphens:none}
