@@ -233,7 +233,8 @@ footer nav{margin-top:8px}
 .btn:disabled,.checkup-form fieldset[disabled] .btn{opacity:.55;cursor:not-allowed}
 .checkup-form fieldset[disabled]{border:0;margin:0;padding:0;min-inline-size:0}
 main p,.faq p{text-align:justify;hyphens:none;-webkit-hyphens:none}
-.card p,.sp p,.filters p,p.upd,p.fonte,p.hero-actions,p.contact-links,p.cal-actions,p.row,p.lab,p.costo,p.fine,p.imp,p.launch,p.pay-amt,p.count,p.amt,p.sum,p.spt,p.spazio-nota,p.spp,.btn{text-align:left;hyphens:none;-webkit-hyphens:none}
+.card p,.sp p,.filters p,p.upd,p.fonte,p.hero-actions,p.contact-links,p.cal-actions,p.row,p.lab,p.costo,p.fine,p.imp,p.launch,p.pay-amt,p.count,p.amt,p.spt,p.spazio-nota,p.spp,.btn{text-align:left;hyphens:none;-webkit-hyphens:none}
+.card p.sum{text-align:justify;hyphens:none;-webkit-hyphens:none;overflow-wrap:break-word}
 .risultati{list-style:none;padding:0;margin:12px 0;display:grid;gap:8px}
 .risultati li{min-width:0;background:#fff;border:1px solid var(--l);border-radius:12px;padding:12px 14px}
 .risultati a{display:flex;align-items:center;min-height:44px;font-weight:800}
@@ -258,7 +259,7 @@ main p,.faq p{text-align:justify;hyphens:none;-webkit-hyphens:none}
 }
 .risultati span{display:block;color:var(--m)}
 .selettore{min-width:0;max-width:100%}
-.selettore p{text-align:justify;hyphens:none;-webkit-hyphens:none}
+.selettore p{text-align:justify;hyphens:none;-webkit-hyphens:none;overflow-wrap:break-word}
 .selettore-passi{display:grid;gap:16px;margin:16px 0}
 .selettore fieldset{border:1px solid var(--l);border-radius:12px;margin:0;padding:12px;min-width:0;background:#fff}
 .selettore legend{font-weight:800;padding:0 4px}
@@ -278,7 +279,7 @@ main p,.faq p{text-align:justify;hyphens:none;-webkit-hyphens:none}
 #selettore-nazionali[aria-pressed="false"]{background:#fff;color:var(--t);border-color:#5c6b82}
 .selettore-ampio{margin-top:12px;padding:12px 14px;border:1px solid var(--b);border-radius:12px;background:#F4FAF7}
 @media(min-width:900px){.selettore-layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
-@media(max-width:600px){.selettore p{text-align:left;hyphens:none;-webkit-hyphens:none}.selettore-azioni{flex-direction:column;align-items:stretch}.selettore-azioni .btn{width:100%}}
+@media(max-width:600px){.selettore-azioni{flex-direction:column;align-items:stretch}.selettore-azioni .btn{width:100%}}
 .no-print .btn{max-width:100%}
 @media print{
   header.top,footer,.skip,.no-print,.sp,.related,.fpef,.bando-checkup,.checkup-ask,.firma-autore,details.menu{display:none !important}
