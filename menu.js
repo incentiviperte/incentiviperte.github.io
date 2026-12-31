@@ -1,42 +1,58 @@
 (function () {
-  var btn = document.querySelector("[data-sottomenu]");
-  if (!btn) return;
-  var panel = document.getElementById(btn.getAttribute("aria-controls"));
-  if (!panel) return;
-  var box = btn.parentElement;
+  var buttons = Array.prototype.slice.call(document.querySelectorAll("[data-sottomenu]"));
+  if (!buttons.length) return;
 
-  function aperto() {
+  function pannello(btn) {
+    return document.getElementById(btn.getAttribute("aria-controls"));
+  }
+
+  function aperto(btn) {
     return btn.getAttribute("aria-expanded") === "true";
   }
 
-  function apri() {
-    btn.setAttribute("aria-expanded", "true");
-    panel.hidden = false;
-  }
-
-  function chiudi(ripristina) {
+  function chiudi(btn, ripristina) {
+    var panel = pannello(btn);
     btn.setAttribute("aria-expanded", "false");
-    panel.hidden = true;
+    if (panel) panel.hidden = true;
     if (ripristina) btn.focus();
   }
 
-  btn.addEventListener("click", function () {
-    if (aperto()) chiudi(false);
-    else apri();
+  function apri(btn) {
+    buttons.forEach(function (altro) {
+      if (altro !== btn) chiudi(altro, false);
+    });
+    var panel = pannello(btn);
+    btn.setAttribute("aria-expanded", "true");
+    if (panel) panel.hidden = false;
+  }
+
+  buttons.forEach(function (btn) {
+    if (!pannello(btn)) return;
+    btn.addEventListener("click", function () {
+      if (aperto(btn)) chiudi(btn, false);
+      else apri(btn);
+    });
   });
 
   document.addEventListener("keydown", function (ev) {
-    if (ev.key === "Escape" && aperto()) {
-      ev.preventDefault();
-      chiudi(true);
-    }
+    if (ev.key !== "Escape") return;
+    buttons.forEach(function (btn) {
+      if (aperto(btn)) {
+        ev.preventDefault();
+        chiudi(btn, true);
+      }
+    });
   });
 
   document.addEventListener("click", function (ev) {
-    if (aperto() && !box.contains(ev.target)) chiudi(false);
+    buttons.forEach(function (btn) {
+      if (aperto(btn) && !btn.parentElement.contains(ev.target)) chiudi(btn, false);
+    });
   });
 
   document.addEventListener("focusin", function (ev) {
-    if (aperto() && !box.contains(ev.target)) chiudi(false);
+    buttons.forEach(function (btn) {
+      if (aperto(btn) && !btn.parentElement.contains(ev.target)) chiudi(btn, false);
+    });
   });
 })();
