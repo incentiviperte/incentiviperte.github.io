@@ -273,13 +273,13 @@ main p a[href^="http"],main p a[href^="mailto:"],main p a.mail,main p code,.faq 
 .risultati a{display:flex;align-items:center;min-height:44px;font-weight:800}
 .tabella-bandi{width:100%;max-width:100%;margin:12px 0;overflow-x:auto}
 .tabella-bandi table{width:100%;border-collapse:collapse;table-layout:fixed}
-.tabella-bandi th,.tabella-bandi td{border:1px solid var(--l);padding:8px 10px;text-align:left;vertical-align:top;overflow-wrap:break-word;hyphens:none;-webkit-hyphens:none}
+.tabella-bandi th,.tabella-bandi td{border:1px solid var(--l);padding:8px 6px;text-align:left;vertical-align:top;overflow-wrap:break-word;hyphens:none;-webkit-hyphens:none}
 .tabella-bandi a{display:inline-flex;align-items:center;min-height:44px;font-weight:800}
 @media(min-width:1024px){
 .tabella-bandi th:nth-child(1),.tabella-bandi td:nth-child(1){width:27%}
-.tabella-bandi th:nth-child(2),.tabella-bandi td:nth-child(2){width:16%}
-.tabella-bandi th:nth-child(3),.tabella-bandi td:nth-child(3){width:15%}
-.tabella-bandi th:nth-child(4),.tabella-bandi td:nth-child(4){width:30%}
+.tabella-bandi th:nth-child(2),.tabella-bandi td:nth-child(2){width:15%}
+.tabella-bandi th:nth-child(3),.tabella-bandi td:nth-child(3){width:20%}
+.tabella-bandi th:nth-child(4),.tabella-bandi td:nth-child(4){width:26%}
 .tabella-bandi th:nth-child(5),.tabella-bandi td:nth-child(5){width:12%;white-space:normal}
 }
 @media(max-width:1023px){
