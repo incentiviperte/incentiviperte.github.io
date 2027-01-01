@@ -335,6 +335,10 @@ main p a[href^="http"],main p a[href^="mailto:"],main p a.mail,main p code,.faq 
 .video-play:hover{background:var(--bd);border-color:var(--bd);color:#fff}
 .video-avanzamento{flex:1 1 auto;min-width:0;min-height:44px;accent-color:var(--b)}
 .video-guida.has-started .video-copertina{display:none}
+.video-home{margin:20px auto 8px;max-width:420px;min-width:0;container-type:inline-size}
+.video-home h2{margin:0 0 8px;font-size:1.3rem}
+.video-home p{margin:0 0 12px}
+.video-home-player{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#0A5A44;border-radius:14px}
 @media(min-width:800px){.video-guida{grid-template-columns:minmax(0,40rem) minmax(280px,340px);justify-content:start;width:fit-content;max-width:100%}.video-riquadro{justify-self:start}}
 @media print{
   header.top,footer,.skip,.no-print,.sp,.related,.fpef,.bando-checkup,.checkup-ask,.firma-autore,details.menu{display:none !important}
