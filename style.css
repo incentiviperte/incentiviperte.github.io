@@ -24,12 +24,14 @@ header.top{background:#fff;border-bottom:1px solid var(--l);position:sticky;top:
 .dnav li{display:flex;align-items:center;white-space:nowrap}
 .dnav .nota-lingua{font-size:12px;white-space:nowrap}
 .dnav .sottomenu{position:relative}
-.dnav .sottomenu-btn{display:flex;align-items:center;min-height:44px;border:0;border-radius:8px;background:transparent;color:var(--t);font-weight:700;font-family:inherit;cursor:pointer}
+.sottomenu-btn{font:inherit;letter-spacing:inherit;line-height:inherit;font-weight:700;color:var(--t);border:0;background:transparent;cursor:pointer}
+.dnav .sottomenu-btn{display:flex;align-items:center;min-height:44px;padding:8px 4px;border:0;border-radius:8px;background:transparent;color:var(--t);font:inherit;letter-spacing:inherit;line-height:inherit;font-size:13px;font-weight:700;cursor:pointer}
 .dnav .sottomenu-btn:hover,.dnav .sottomenu-btn[aria-expanded="true"],.dnav .sottomenu-btn[aria-current="true"]{background:#E7F4EE;color:var(--b)}
 .dnav .sottomenu ul{position:absolute;top:calc(100% + 4px);left:0;z-index:8;display:flex;flex-direction:column;gap:2px;min-width:220px;margin:0;padding:8px;background:#fff;border:1px solid var(--l);border-radius:12px;box-shadow:0 8px 24px #0002}
 .dnav .sottomenu ul[hidden]{display:none}
 details.menu .sottomenu{display:block;width:100%}
-details.menu .sottomenu-btn{display:flex;align-items:center;width:100%;min-height:44px;border:0;border-radius:8px;background:transparent;color:var(--t);font-weight:700;font-family:inherit;cursor:pointer;text-align:left;padding:8px 10px}
+details.menu nav{font-size:15px}
+details.menu .sottomenu-btn{display:flex;align-items:center;width:100%;min-height:44px;border:0;border-radius:8px;background:transparent;color:var(--t);font:inherit;letter-spacing:inherit;line-height:inherit;font-size:inherit;font-weight:700;cursor:pointer;text-align:left;padding:8px}
 details.menu .sottomenu-btn[aria-expanded="true"],details.menu .sottomenu-btn[aria-current="true"]{background:#E7F4EE;color:var(--b)}
 details.menu .sottomenu ul{display:flex;flex-direction:column;gap:2px;margin:0;padding:4px 0 4px 12px}
 details.menu .sottomenu ul[hidden]{display:none}
@@ -260,7 +262,14 @@ footer nav{margin-top:8px}
 .riepilogo-scadenze li[hidden]{display:none}
 .riepilogo-scadenze a{font-weight:700;overflow-wrap:anywhere;min-width:0}
 .riepilogo-scadenze .ente,.riepilogo-scadenze .quando{color:var(--m);font-size:15px;min-width:0;overflow-wrap:anywhere}
-@media (max-width:360px){.riepilogo-scadenze li{grid-template-columns:minmax(0,1fr)}}
+.riepilogo-scadenze .eti{display:none}
+@media (max-width:639px){
+.riepilogo-scadenze{display:flex;flex-direction:column;gap:12px}
+.riepilogo-scadenze li{display:flex;flex-direction:column;align-items:stretch;gap:6px;width:100%;max-width:100%;padding:14px;background:#fff;border:1px solid var(--l);border-radius:12px;text-align:left}
+.riepilogo-scadenze a{font-size:16px;font-weight:600;line-height:1.35;text-align:left}
+.riepilogo-scadenze .ente,.riepilogo-scadenze .quando{display:block;font-size:14px;line-height:1.4;color:var(--t);text-align:left}
+.riepilogo-scadenze .eti{display:inline;font-weight:700;color:var(--t);margin-right:6px}
+}
 .nota-lingua{font-size:14px;color:var(--m);margin:4px 0 0}
 .pacchetti{display:grid;gap:12px;margin:12px 0}
 .imp{font-weight:800;color:var(--b);margin:8px 0}
