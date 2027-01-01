@@ -235,8 +235,9 @@ footer nav{margin-top:8px}
 .pay-actions .btn{text-align:center}
 @media(max-width:600px){.pay-actions{flex-direction:column;align-items:stretch}.pay-choice{align-items:stretch}.pay-actions .btn{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media(min-width:1280px){.dnav a,.dnav .sottomenu-btn{font-size:13px;padding:8px 3px;white-space:nowrap}.brand img{max-height:34px;max-width:112px}.bar{gap:6px}header .wrap{padding-left:8px;padding-right:8px}}
-@media(min-width:1440px){.dnav a,.dnav .sottomenu-btn{font-size:14px;padding:8px 5px}.brand img{max-height:36px;max-width:140px}.bar{gap:8px}header .wrap{padding-left:10px;padding-right:10px}}
+@media(min-width:1024px){.bar{gap:24px}}
+@media(min-width:1280px){.dnav a,.dnav .sottomenu-btn{font-size:13px;padding:8px 3px;white-space:nowrap}.brand img{max-height:34px;max-width:112px}.bar{gap:24px}header .wrap{padding-left:8px;padding-right:8px}}
+@media(min-width:1440px){.dnav a,.dnav .sottomenu-btn{font-size:14px;padding:8px 5px}.brand img{max-height:36px;max-width:140px}.bar{gap:24px}header .wrap{padding-left:10px;padding-right:10px}}
 .lang-switch{display:flex;gap:2px;align-items:center;flex:0 0 auto}
 .lang-switch a{min-height:44px;min-width:36px;display:flex;align-items:center;justify-content:center;padding:6px 8px;border-radius:8px;text-decoration:none;color:var(--t);font-weight:800;font-size:14px}
 .lang-switch a[aria-current="true"]{background:#E7F4EE;color:var(--b)}
