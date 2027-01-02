@@ -1,4 +1,4 @@
-const CACHE = "incentiviperte-5ad9aa4d2faee9b9";
+const CACHE = "incentiviperte-6cb92144d0580ce4";
 const PRECACHE = [
     "/offline.html",
     "/en/offline.html",

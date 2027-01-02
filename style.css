@@ -253,7 +253,7 @@ footer nav{margin-top:8px}
 @media(max-width:600px){.pay-actions{flex-direction:column;align-items:stretch}.pay-choice{align-items:stretch}.pay-actions .btn{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media(min-width:1024px){.bar{gap:24px}}
-@media(min-width:1280px){.dnav a,.dnav .sottomenu-btn{font-size:13px;padding:8px 3px;white-space:nowrap}.brand img{max-height:34px;max-width:112px}.bar{gap:24px}header .wrap{padding-left:8px;padding-right:8px}}
+@media(min-width:1280px){.dnav a,.dnav .sottomenu-btn{font-size:13px;padding:8px 3px;white-space:nowrap}.brand img{max-height:34px;max-width:112px}.bar{gap:24px}header .wrap{padding-left:8px;padding-right:8px}.dnav ul,.dnav li,.dnav a,.dnav .sottomenu-btn{min-width:0}.dnav a,.dnav .sottomenu-btn{overflow-wrap:anywhere}}
 @media(min-width:1440px){.dnav a,.dnav .sottomenu-btn{font-size:14px;padding:8px 5px}.brand img{max-height:36px;max-width:140px}.bar{gap:24px}header .wrap{padding-left:10px;padding-right:10px}}
 .lang-switch{display:flex;gap:2px;align-items:center;flex:0 0 auto}
 .lang-switch a{min-height:44px;min-width:36px;display:flex;align-items:center;justify-content:center;padding:6px 8px;border-radius:8px;text-decoration:none;color:var(--t);font-weight:800;font-size:14px}
@@ -263,7 +263,7 @@ footer nav{margin-top:8px}
 .profili li{text-align:left;hyphens:none;-webkit-hyphens:none;text-wrap:pretty;word-spacing:normal}
 .foto-davide{margin:12px auto;max-width:min(100%,320px)}
 .foto-davide img{display:block;width:100%;height:auto;object-fit:contain}
-.logo-ma{display:block;width:64px;height:auto;margin:0 0 10px;object-fit:contain}
+.logo-ma{display:block;width:64px;height:auto;margin:0 auto 10px;margin-inline:auto;object-fit:contain}
 .riepilogo-scadenze{list-style:none;margin:8px 0 16px;padding:0}
 .riepilogo-scadenze li{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) max-content;gap:2px 14px;align-items:baseline;padding:7px 0;border-bottom:1px solid var(--l);min-width:0}
 .riepilogo-scadenze li[hidden]{display:none}
